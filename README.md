@@ -55,7 +55,7 @@ Monthly PAYE = annual PAYE ÷ 12 (even-month estimate, labelled as such).
 ## TODO before launch
 - [ ] Confirm real Cloudflare Pages URL; update canonical/OG/Twitter/JSON-LD/sitemap/robots if suffixed.
 - [ ] Add Google site-verification meta tag (HTML comment placeholder in <head>; same tag all 7 sites).
-- [ ] Replace 13 ad placeholders with real Adsterra banner units via same-origin ad-frame
-      (728×90, 300×250, 320×50, 160×600; clean banners only, all other formats OFF).
 - [ ] Live check at mobile width: theme toggle, calculator, layout, ad slots.
 - [ ] Re-verify ₦70,000 minimum wage and bands if rules change; update "checked" date.
+
+- Ads implemented locally 2026-12-30: real Adsterra clean banner units (728x90/300x250/320x50/160x600) in all 13 slots via same-origin `ad-frame.html` (key/size whitelist validation). Pending: push, deploy, live verification. Note: Adsterra has no finance category (Other used) and no gambling blocklist control was found; adult ads OFF. Gambling is not claimed blocked.
