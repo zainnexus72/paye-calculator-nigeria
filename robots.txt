@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paye-calculator-nigeria.pages.dev/sitemap.xml

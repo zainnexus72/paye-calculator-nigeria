@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+<title>PAYE Calculator Nigeria — 2026 Tax Bands</title>
+<meta name="description" content="Free PAYE calculator for Nigeria using the Nigeria Tax Act 2025 bands in force from 1 January 2026. See chargeable income, band-by-band tax, annual and monthly PAYE, rent relief and effective rate.">
+<link rel="canonical" href="https://paye-calculator-nigeria.pages.dev/">
+<meta name="robots" content="index,follow">
+<!-- TODO: add Google site-verification meta tag here (same tag on all 7 sites) once Search Console property is created. Do not invent a tag. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="PAYE Calculator Nigeria — 2026 Tax Bands">
+<meta property="og:description" content="Calculate Nigerian PAYE with the 2026 Nigeria Tax Act bands: chargeable income, band breakdown, rent relief, annual and monthly tax.">
+<meta property="og:url" content="https://paye-calculator-nigeria.pages.dev/">
+<meta property="og:image" content="https://paye-calculator-nigeria.pages.dev/og.svg">
+<meta property="og:site_name" content="PAYE Calculator Nigeria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PAYE Calculator Nigeria — 2026 Tax Bands">
+<meta name="twitter:description" content="Calculate Nigerian PAYE with the 2026 Nigeria Tax Act bands: chargeable income, band breakdown, rent relief, annual and monthly tax.">
+<meta name="twitter:image" content="https://paye-calculator-nigeria.pages.dev/og.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ccircle cx='22' cy='22' r='7' fill='none' stroke='%23fff' stroke-width='5'/%3E%3Ccircle cx='42' cy='42' r='7' fill='none' stroke='%23fff' stroke-width='5'/%3E%3Cpath d='M44 14 L20 50' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://paye-calculator-nigeria.pages.dev/#org","name":"PAYE Calculator Nigeria","url":"https://paye-calculator-nigeria.pages.dev/","logo":"https://paye-calculator-nigeria.pages.dev/og.svg"},
+{"@type":"WebSite","@id":"https://paye-calculator-nigeria.pages.dev/#website","name":"PAYE Calculator Nigeria","url":"https://paye-calculator-nigeria.pages.dev/","publisher":{"@id":"https://paye-calculator-nigeria.pages.dev/#org"}},
+{"@type":"WebPage","@id":"https://paye-calculator-nigeria.pages.dev/#webpage","url":"https://paye-calculator-nigeria.pages.dev/","name":"PAYE Calculator Nigeria — 2026 Tax Bands","isPartOf":{"@id":"https://paye-calculator-nigeria.pages.dev/#website"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://paye-calculator-nigeria.pages.dev/"},{"@type":"ListItem","position":2,"name":"PAYE Calculator Nigeria","item":"https://paye-calculator-nigeria.pages.dev/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What are the PAYE tax bands in Nigeria for 2026?","acceptedAnswer":{"@type":"Answer","text":"Under the Nigeria Tax Act 2025, in force from 1 January 2026, annual chargeable income is taxed at 0% on the first ₦800,000, then 15%, 18%, 21%, 23% and 25% on the slices above ₦50,000,000."}},
+{"@type":"Question","name":"Does the Consolidated Relief Allowance (CRA) still apply?","acceptedAnswer":{"@type":"Answer","text":"No. The CRA and the old 1% minimum tax no longer apply from 1 January 2026. The first ₦800,000 of chargeable income is taxed at 0% instead."}},
+{"@type":"Question","name":"How does rent relief work?","acceptedAnswer":{"@type":"Answer","text":"Rent relief is 20% of annual rent actually paid, capped at ₦500,000 a year. The cap is reached at ₦2,500,000 of annual rent. Reliefs must be claimed with evidence if requested."}},
+{"@type":"Question","name":"Is minimum-wage income taxed?","acceptedAnswer":{"@type":"Answer","text":"Employment income at or below the national minimum wage (₦70,000 a month in 2026) is exempt. Earning above it uses the normal chargeable-income calculation with the ₦800,000 zero-rate band."}},
+{"@type":"Question","name":"Why is monthly PAYE called an even-month estimate?","acceptedAnswer":{"@type":"Answer","text":"The bands are annual. Dividing annual PAYE by 12 is exact only when pay is even every month. Bonuses, arrears or a mid-year start need cumulative payroll, so your payslip may differ."}},
+{"@type":"Question","name":"Which deductions reduce chargeable income?","acceptedAnswer":{"@type":"Answer","text":"Your own pension, NHF and health-insurance contributions, owner-occupied home-loan interest, life-insurance or deferred-annuity premiums, and rent relief can reduce chargeable income under section 30 of the Nigeria Tax Act 2025. Employer contributions are not your deduction."}}
+]}
+]}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fff;--fg:#000;--muted:#444;--card:#fff;--line:#000;--soft:#f4f4f4;--btn:#000;--btnfg:#fff;--focus:#000}
+html[data-theme="dark"]{--bg:#000;--fg:#fff;--muted:#ccc;--card:#0a0a0a;--line:#fff;--soft:#161616;--btn:#fff;--btnfg:#000;--focus:#fff}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;font-size:16px}
+a{color:var(--fg);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:20}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;min-width:0}
+.brand span{overflow-wrap:anywhere}
+.logo{flex:0 0 auto;width:42px;height:42px}
+.toggle{min-width:44px;min-height:44px;border:2px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:8px}
+.toggle svg{width:22px;height:22px}
+html[data-theme="light"] .icon-sun{display:none}
+html[data-theme="dark"] .icon-moon{display:none}
+.hero{padding:28px 0 8px}
+.eyebrow{font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.08;margin:.25em 0 .35em}
+h2{font-size:clamp(1.35rem,4vw,2rem);line-height:1.2;margin:0 0 .5em}
+h3{margin:.2em 0 .4em}
+.lede{font-size:1.08rem;max-width:46rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr;gap:18px;margin:20px 0}
+@media(min-width:860px){.grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}}
+.card{border:2px solid var(--line);border-radius:18px;padding:18px;background:var(--card);min-width:0}
+.card.soft{background:var(--soft)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+label:first-of-type{margin-top:0}
+.hint{font-weight:400;color:var(--muted);font-size:.9rem;display:block;margin-top:2px}
+input[type="text"]{width:100%;min-width:0;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:1.05rem;background:var(--bg);color:var(--fg)}
+.two{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin-top:16px}
+.check input{width:22px;height:22px;flex:0 0 auto;margin-top:2px;accent-color:#000}
+html[data-theme="dark"] .check input{accent-color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border:2px solid var(--line);border-radius:999px;background:var(--btn);color:var(--btnfg);font-weight:800;cursor:pointer;text-decoration:none;margin-top:16px}
+.btn.secondary{background:var(--bg);color:var(--fg)}
+.msg{border:2px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:14px;background:var(--soft)}
+.msg[hidden]{display:none}
+.big{font-size:clamp(1.8rem,6vw,2.6rem);font-weight:900;line-height:1.1;overflow-wrap:anywhere}
+.rows{margin:14px 0;padding:0;list-style:none}
+.rows li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--muted)}
+.rows li span:last-child{font-weight:800;text-align:right;overflow-wrap:anywhere}
+.tablewrap{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{border-bottom:1px solid var(--muted);padding:8px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.cards{display:grid;grid-template-columns:1fr;gap:14px;margin:16px 0}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
+.steps{display:grid;grid-template-columns:1fr;gap:14px;margin:16px 0}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.num{width:38px;height:38px;border:2px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:8px}
+section.block{padding:26px 0}
+details{border:2px solid var(--line);border-radius:14px;padding:4px 16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;font-weight:800;padding:12px 0;min-height:44px}
+.ad{margin:18px auto;border:1px dashed var(--muted);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-align:center;max-width:100%;overflow:hidden;background:var(--soft)}
+.ad[data-ad-size="728x90"]{width:min(728px,100%);height:90px}
+.ad[data-ad-size="300x250"]{width:min(300px,100%);height:250px}
+.ad[data-ad-size="320x50"]{width:min(320px,100%);height:50px}
+.ad[data-ad-size="160x600"]{width:160px;height:600px}
+@media(max-width:760px){.ad[data-ad-size="728x90"]{width:min(320px,100%);height:50px}}
+.rail{display:none}
+@media(min-width:1420px){.rail{display:flex;position:fixed;top:110px;z-index:5;margin:0}.rail.left{left:12px}.rail.right{right:12px}}
+.sticky-ad{position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:30;margin:0;border-radius:10px 10px 0 0;background:var(--bg)}
+.sticky-ad button{position:absolute;top:2px;right:2px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--fg);cursor:pointer;font-size:1rem;line-height:1}
+body{padding-bottom:64px}
+footer.site{background:#000;color:#fff;margin-top:30px;padding:30px 0 90px}
+footer.site a{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.2fr 1fr 1fr}}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:8px 0}
+.small{font-size:.92rem;color:var(--muted)}
+footer .small{color:#ddd}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap header-in">
+<a class="brand" href="./" aria-label="PAYE Calculator Nigeria home">
+<svg class="logo" viewBox="0 0 64 64" role="img" aria-label="PAYE Calculator Nigeria logo"><rect width="64" height="64" rx="14" fill="#000" stroke="#fff" stroke-width="2"/><circle cx="22" cy="22" r="7" fill="none" stroke="#fff" stroke-width="5"/><circle cx="42" cy="42" r="7" fill="none" stroke="#fff" stroke-width="5"/><path d="M44 14 L20 50" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>
+<span>PAYE Calculator Nigeria</span></a>
+<button class="toggle" id="themeToggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 13A8 8 0 1 1 11 4a6.5 6.5 0 0 0 9 9z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+</button>
+</div></header>
+
+<div class="ad rail left" data-ad-size="160x600" data-ad-slot="left-rail" aria-hidden="true">Advertisement</div>
+<div class="ad rail right" data-ad-size="160x600" data-ad-slot="right-rail" aria-hidden="true">Advertisement</div>
+
+<main class="wrap">
+<div class="ad" data-ad-size="728x90" data-ad-size-mobile="320x50" data-ad-slot="header-leaderboard" aria-hidden="true">Advertisement</div>
+
+<section class="hero">
+<p class="eyebrow">Nigeria · 2026 rules, checked 30 Dec 2026</p>
+<h1>PAYE Calculator Nigeria</h1>
+<p class="lede">Work out your Pay As You Earn tax under the Nigeria Tax Act 2025 bands in force from 1 January 2026 — chargeable income, band-by-band breakdown, rent relief, and annual and monthly PAYE. This page is tax only; for a full gross-to-net payslip use our <a href="https://salary-calculator-nigeria.pages.dev/" rel="noopener">Salary Calculator Nigeria</a>.</p>
+</section>
+
+<div class="grid">
+<section class="card" aria-labelledby="calcHeading">
+<h2 id="calcHeading">Calculate your PAYE</h2>
+<form id="payeForm" novalidate>
+<label for="gross">Monthly gross pay (₦)<span class="hint">Total employment pay before deductions, in an even month.</span></label>
+<input id="gross" type="text" inputmode="decimal" autocomplete="off" value="300000">
+<div class="two">
+<div><label for="basic">Basic salary / month (₦)</label><input id="basic" type="text" inputmode="decimal" autocomplete="off" value="150000"></div>
+<div><label for="housing">Housing allowance / month (₦)</label><input id="housing" type="text" inputmode="decimal" autocomplete="off" value="80000"></div>
+<div><label for="transport">Transport allowance / month (₦)</label><input id="transport" type="text" inputmode="decimal" autocomplete="off" value="40000"></div>
+<div><label for="pensionOverride">Your pension / month (₦, optional)<span class="hint">Leave blank for 8% of basic + housing + transport.</span></label><input id="pensionOverride" type="text" inputmode="decimal" autocomplete="off" placeholder="Auto"></div>
+<div><label for="nhf">NHF contribution / month (₦)</label><input id="nhf" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
+<div><label for="health">Health insurance / month (₦)</label><input id="health" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
+</div>
+<label for="rent">Annual rent actually paid (₦)<span class="hint">Rent relief is 20% of this, capped at ₦500,000 a year. Use only the share you actually bear.</span></label>
+<input id="rent" type="text" inputmode="decimal" autocomplete="off" value="1200000">
+<div class="two">
+<div><label for="otherDeductions">Other eligible deductions / year (₦)<span class="hint">Home-loan interest, life-insurance premiums, etc.</span></label><input id="otherDeductions" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
+<div><label for="exempt">Exempt income / year (₦)<span class="hint">Only income you have confirmed is exempt.</span></label><input id="exempt" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
+</div>
+<p class="msg" id="formMsg" role="status" hidden></p>
+<button class="btn secondary" type="button" id="resetBtn">Reset example</button>
+</form>
+</section>
+
+<section class="card soft" aria-labelledby="resultHeading">
+<h2 id="resultHeading">Your PAYE result</h2>
+<div aria-live="polite">
+<p class="small">Monthly PAYE (even-month estimate)</p>
+<p class="big" id="monthlyPaye">₦0.00</p>
+<p id="exemptNote" class="msg" hidden>Employment income at or below the ₦70,000/month national minimum wage is exempt, so PAYE is ₦0.</p>
+<ul class="rows">
+<li><span>Annual gross pay</span><span id="annualGross">—</span></li>
+<li><span>Eligible deductions (incl. rent relief)</span><span id="totalDeductions">—</span></li>
+<li><span>Rent relief included</span><span id="rentRelief">—</span></li>
+<li><span>Chargeable income / year</span><span id="chargeable">—</span></li>
+<li><span>Annual PAYE</span><span id="annualPaye">—</span></li>
+<li><span>Effective tax rate on gross</span><span id="effectiveRate">—</span></li>
+<li><span>Pay after PAYE only / month*</span><span id="afterPaye">—</span></li>
+</ul>
+<p class="small">*Before pension, NHF, health and any other payroll deductions. For full take-home pay, use the <a href="https://salary-calculator-nigeria.pages.dev/" rel="noopener">Salary Calculator Nigeria</a>.</p>
+</div>
+<h3>Band-by-band breakdown</h3>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Chargeable income slice</th><th scope="col">Rate</th><th scope="col">Taxed amount</th><th scope="col">Tax</th></tr></thead>
+<tbody id="bandRows"></tbody>
+</table></div>
+<p class="small">Formula: chargeable income = annual pay − eligible deductions − min(20% × annual rent, ₦500,000). Marginal bands are then applied; monthly PAYE = annual PAYE ÷ 12.</p>
+</section>
+</div>
+
+<div class="ad" data-ad-size="300x250" data-ad-slot="hero-rectangle" aria-hidden="true">Advertisement</div>
+
+<section class="block" aria-labelledby="guideHeading">
+<h2 id="guideHeading">2026 PAYE rules in plain English</h2>
+<div class="cards">
+<article class="card"><h3>New bands from 1 Jan 2026</h3><p>The Nigeria Tax Act 2025 replaced the old Personal Income Tax Act. The first ₦800,000 of annual chargeable income is taxed at 0%, then 15%, 18%, 21%, 23% and 25% above ₦50,000,000. Bands are marginal slices, not one flat rate on everything.</p></article>
+<article class="card"><h3>CRA is gone</h3><p>The old Consolidated Relief Allowance and the 1% minimum tax no longer apply. If a calculator still shows 7–24% bands plus CRA, it is using pre-2026 rules.</p></article>
+<article class="card"><h3>Rent relief</h3><p>You can deduct 20% of annual rent actually paid, up to ₦500,000 a year. Reliefs must be claimed properly, with evidence if your employer or State IRS asks.</p></article>
+<article class="card"><h3>Your deductions only</h3><p>Your own pension, NHF and health contributions can reduce chargeable income. Your employer's pension or health contribution is paid on top and is not your deduction.</p></article>
+</div>
+</section>
+
+<div class="ad" data-ad-size="728x90" data-ad-size-mobile="320x50" data-ad-slot="infeed-1" aria-hidden="true">Advertisement</div>
+
+<section class="block" aria-labelledby="howHeading">
+<h2 id="howHeading">How it works</h2>
+<div class="steps">
+<article class="card"><div class="num">1</div><h3>Enter your pay</h3><p>Add monthly gross pay and the basic, housing and transport split used for your pension. Override pension if your payslip shows a different amount.</p></article>
+<article class="card"><div class="num">2</div><h3>Add reliefs</h3><p>Enter NHF, health insurance, annual rent and any other eligible deductions. Rent relief is capped automatically at ₦500,000.</p></article>
+<article class="card"><div class="num">3</div><h3>Read the breakdown</h3><p>See chargeable income, tax in each band, annual PAYE, the even-month estimate and your effective rate — updated instantly.</p></article>
+</div>
+</section>
+
+<div class="ad" data-ad-size="300x250" data-ad-slot="infeed-2" aria-hidden="true">Advertisement</div>
+<div class="ad" data-ad-size="320x50" data-ad-slot="infeed-3" aria-hidden="true">Advertisement</div>
+
+<section class="block" aria-labelledby="bandsHeading">
+<h2 id="bandsHeading">Nigeria PAYE bands (annual chargeable income)</h2>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Slice</th><th scope="col">Rate</th><th scope="col">Maximum tax in slice</th></tr></thead>
+<tbody>
+<tr><td>First ₦800,000</td><td>0%</td><td>₦0</td></tr>
+<tr><td>Next ₦2,200,000 (to ₦3,000,000)</td><td>15%</td><td>₦330,000</td></tr>
+<tr><td>Next ₦9,000,000 (to ₦12,000,000)</td><td>18%</td><td>₦1,620,000</td></tr>
+<tr><td>Next ₦13,000,000 (to ₦25,000,000)</td><td>21%</td><td>₦2,730,000</td></tr>
+<tr><td>Next ₦25,000,000 (to ₦50,000,000)</td><td>23%</td><td>₦5,750,000</td></tr>
+<tr><td>Above ₦50,000,000</td><td>25%</td><td>—</td></tr>
+</tbody></table></div>
+<p>Example: ₦300,000/month gross with pension, NHF of ₦3,750/month, health of ₦7,500/month and ₦1,200,000 annual rent gives chargeable income of ₦2,965,800 and PAYE of ₦324,870 a year (₦27,072.50 a month). The values loaded above leave NHF and health at ₦0 (matching the Salary Calculator defaults); enter those two amounts to reproduce this example.</p>
+</section>
+
+<div class="ad" data-ad-size="300x250" data-ad-slot="infeed-4" aria-hidden="true">Advertisement</div>
+<div class="ad" data-ad-size="728x90" data-ad-size-mobile="320x50" data-ad-slot="infeed-5" aria-hidden="true">Advertisement</div>
+
+<section class="block" aria-labelledby="faqHeading">
+<h2 id="faqHeading">Frequently asked questions</h2>
+<details><summary>What are the PAYE tax bands in Nigeria for 2026?</summary><p>Under the Nigeria Tax Act 2025, in force from 1 January 2026, annual chargeable income is taxed at 0% on the first ₦800,000, then 15%, 18%, 21%, 23% and 25% on the slices above ₦50,000,000.</p></details>
+<details><summary>Does the Consolidated Relief Allowance (CRA) still apply?</summary><p>No. The CRA and the old 1% minimum tax no longer apply from 1 January 2026. The first ₦800,000 of chargeable income is taxed at 0% instead.</p></details>
+<details><summary>How does rent relief work?</summary><p>Rent relief is 20% of annual rent actually paid, capped at ₦500,000 a year. The cap is reached at ₦2,500,000 of annual rent. Reliefs must be claimed with evidence if requested.</p></details>
+<details><summary>Is minimum-wage income taxed?</summary><p>Employment income at or below the national minimum wage (₦70,000 a month in 2026) is exempt. Earning above it uses the normal chargeable-income calculation with the ₦800,000 zero-rate band.</p></details>
+<details><summary>Why is monthly PAYE called an even-month estimate?</summary><p>The bands are annual. Dividing annual PAYE by 12 is exact only when pay is even every month. Bonuses, arrears or a mid-year start need cumulative payroll, so your payslip may differ.</p></details>
+<details><summary>Which deductions reduce chargeable income?</summary><p>Your own pension, NHF and health-insurance contributions, owner-occupied home-loan interest, life-insurance or deferred-annuity premiums, and rent relief can reduce chargeable income under section 30 of the Nigeria Tax Act 2025. Employer contributions are not your deduction.</p></details>
+</section>
+
+<div class="ad" data-ad-size="300x250" data-ad-slot="infeed-6" aria-hidden="true">Advertisement</div>
+
+<section class="block" aria-labelledby="sourcesHeading">
+<h2 id="sourcesHeading">Official sources</h2>
+<ul>
+<li><a href="https://lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" target="_blank" rel="noopener">Nigeria Tax Act 2025 gazette (official text, hosted by LIRS)</a></li>
+<li><a href="https://www.nrs.gov.ng/page/nigeria-tax-reform-bill" target="_blank" rel="noopener">Nigeria Revenue Service — tax reform snapshot</a></li>
+<li><a href="https://taxsummaries.pwc.com/nigeria/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC Nigeria personal income tax summary (secondary guide)</a></li>
+</ul>
+<div class="card soft"><h3>Disclaimer</h3><p>Estimate only, based on the Nigeria Tax Act 2025 rules in force from 1 January 2026 (2026 rules, checked 30 Dec 2026). Your employer's payroll and your State Internal Revenue Service determine your actual PAYE. Reliefs must be claimed with evidence. Confirm current rules with the Nigeria Revenue Service / your State IRS. Nothing you type is stored or sent anywhere — the calculation runs in your browser.</p></div>
+</section>
+
+<div class="ad" data-ad-size="320x50" data-ad-slot="infeed-7" aria-hidden="true">Advertisement</div>
+<div class="ad" data-ad-size="728x90" data-ad-size-mobile="320x50" data-ad-slot="footer-leaderboard" aria-hidden="true">Advertisement</div>
+</main>
+
+<footer class="site"><div class="wrap foot-grid">
+<div>
+<a class="brand" href="./" aria-label="PAYE Calculator Nigeria home">
+<svg class="logo" viewBox="0 0 64 64" role="img" aria-label="PAYE Calculator Nigeria logo"><rect width="64" height="64" rx="14" fill="#fff"/><circle cx="22" cy="22" r="7" fill="none" stroke="#000" stroke-width="5"/><circle cx="42" cy="42" r="7" fill="none" stroke="#000" stroke-width="5"/><path d="M44 14 L20 50" stroke="#000" stroke-width="5" stroke-linecap="round"/></svg>
+<span>PAYE Calculator Nigeria</span></a>
+<p class="small">Free Nigerian PAYE estimates using the 2026 Nigeria Tax Act bands. Checked 30 Dec 2026.</p>
+</div>
+<nav aria-label="More Nigeria calculators"><h3>More Nigeria calculators</h3><ul>
+<li><a href="https://electricity-bill-calculator-nigeria.pages.dev/" rel="noopener">Electricity Bill Calculator Nigeria</a></li>
+<li><a href="https://generator-fuel-cost-calculator-nigeria.pages.dev/" rel="noopener">Generator Fuel Cost Calculator Nigeria</a></li>
+<li><a href="https://salary-calculator-nigeria.pages.dev/" rel="noopener">Salary Calculator Nigeria</a></li>
+<li><a href="https://loan-calculator-nigeria.pages.dev/" rel="noopener">Loan Calculator Nigeria</a></li>
+<li><a href="https://vat-calculator-nigeria.pages.dev/" rel="noopener">VAT Calculator Nigeria</a></li>
+<li><a href="https://rent-calculator-nigeria.pages.dev/" rel="noopener">Rent Calculator Nigeria</a></li>
+</ul></nav>
+<div><h3>About this tool</h3><p class="small">Tax only — chargeable income, band breakdown and PAYE. For pension, NHF, health and full take-home pay, use the Salary Calculator. Estimates only; confirm with your State IRS.</p></div>
+</div></footer>
+
+<div class="ad sticky-ad" data-ad-size="320x50" data-ad-slot="sticky-bottom" id="stickyAd" aria-label="Advertisement">Advertisement<button type="button" id="stickyClose" aria-label="Close advertisement">×</button></div>
+
+<script>
+/* PAYE-ENGINE-START */
+var PAYE_BANDS=[
+ {width:800000,rate:0,label:'First ₦800,000'},
+ {width:2200000,rate:0.15,label:'Next ₦2,200,000'},
+ {width:9000000,rate:0.18,label:'Next ₦9,000,000'},
+ {width:13000000,rate:0.21,label:'Next ₦13,000,000'},
+ {width:25000000,rate:0.23,label:'Next ₦25,000,000'},
+ {width:Infinity,rate:0.25,label:'Above ₦50,000,000'}
+];
+function payeNum(v){var n=Number(String(v==null?'':v).replace(/,/g,''));return isFinite(n)&&n>0?n:0;}
+function computePaye(input){
+ var monthlyGross=payeNum(input.monthlyGross);
+ var pensionable=payeNum(input.basic)+payeNum(input.housing)+payeNum(input.transport);
+ var pensionMonthly=(input.pensionOverride!==''&&input.pensionOverride!=null)?payeNum(input.pensionOverride):0.08*pensionable;
+ var annualGross=monthlyGross*12;
+ var rentRelief=Math.min(0.20*payeNum(input.annualRent),500000);
+ var deductions=(pensionMonthly+payeNum(input.nhfMonthly)+payeNum(input.healthMonthly))*12
+   +rentRelief+payeNum(input.otherDeductionsAnnual)+payeNum(input.exemptAnnual);
+ var chargeable=Math.max(0,annualGross-deductions);
+ var exemptMinimumWage=monthlyGross>0&&monthlyGross<=70000;
+ var remaining=chargeable,annualPaye=0,bands=[];
+ for(var i=0;i<PAYE_BANDS.length;i++){
+   var b=PAYE_BANDS[i];
+   var taxed=Math.min(remaining,b.width);
+   if(taxed<0)taxed=0;
+   var tax=exemptMinimumWage?0:taxed*b.rate;
+   bands.push({label:b.label,rate:b.rate,taxed:taxed,tax:tax});
+   annualPaye+=tax;remaining-=taxed;
+   if(remaining<=0&&i>=0){for(var j=i+1;j<PAYE_BANDS.length;j++){bands.push({label:PAYE_BANDS[j].label,rate:PAYE_BANDS[j].rate,taxed:0,tax:0});}break;}
+ }
+ if(exemptMinimumWage)annualPaye=0;
+ var monthlyPaye=annualPaye/12;
+ return {monthlyGross:monthlyGross,annualGross:annualGross,pensionableMonthly:pensionable,
+  pensionMonthly:pensionMonthly,rentRelief:rentRelief,totalDeductions:deductions,
+  chargeable:chargeable,annualPaye:annualPaye,monthlyPaye:monthlyPaye,
+  effectiveRate:annualGross>0?annualPaye/annualGross:0,
+  afterPayeMonthly:monthlyGross-monthlyPaye,exemptMinimumWage:exemptMinimumWage,bands:bands};
+}
+/* PAYE-ENGINE-END */
+
+(function(){
+ var fmt=new Intl.NumberFormat('en-NG',{style:'currency',currency:'NGN',minimumFractionDigits:2,maximumFractionDigits:2});
+ function money(n){return fmt.format(Math.round(n*100)/100);}
+ function val(id){return document.getElementById(id).value;}
+ function render(){
+  var r=computePaye({monthlyGross:val('gross'),basic:val('basic'),housing:val('housing'),
+   transport:val('transport'),pensionOverride:val('pensionOverride'),nhfMonthly:val('nhf'),
+   healthMonthly:val('health'),annualRent:val('rent'),otherDeductionsAnnual:val('otherDeductions'),
+   exemptAnnual:val('exempt')});
+  document.getElementById('monthlyPaye').textContent=money(r.monthlyPaye);
+  document.getElementById('annualGross').textContent=money(r.annualGross);
+  document.getElementById('totalDeductions').textContent=money(r.totalDeductions);
+  document.getElementById('rentRelief').textContent=money(r.rentRelief);
+  document.getElementById('chargeable').textContent=money(r.chargeable);
+  document.getElementById('annualPaye').textContent=money(r.annualPaye);
+  document.getElementById('effectiveRate').textContent=(r.effectiveRate*100).toFixed(2)+'%';
+  document.getElementById('afterPaye').textContent=money(r.afterPayeMonthly);
+  document.getElementById('exemptNote').hidden=!r.exemptMinimumWage;
+  var msg=document.getElementById('formMsg'),notes=[];
+  if(r.pensionableMonthly>r.monthlyGross&&r.monthlyGross>0)notes.push('Basic + housing + transport is more than gross pay — check the split; pension is based on that split.');
+  if(r.totalDeductions>r.annualGross&&r.annualGross>0)notes.push('Deductions are more than annual pay, so chargeable income is shown as ₦0.');
+  if(r.monthlyGross===0)notes.push('Enter your monthly gross pay to see your PAYE.');
+  msg.hidden=notes.length===0;msg.textContent=notes.join(' ');
+  var html='';
+  r.bands.forEach(function(b){
+   html+='<tr><td>'+b.label+'</td><td>'+Math.round(b.rate*100)+'%</td><td>'+money(b.taxed)+'</td><td>'+money(b.tax)+'</td></tr>';
+  });
+  document.getElementById('bandRows').innerHTML=html;
+ }
+ var ids=['gross','basic','housing','transport','pensionOverride','nhf','health','rent','otherDeductions','exempt'];
+ ids.forEach(function(id){document.getElementById(id).addEventListener('input',render);});
+ document.getElementById('payeForm').addEventListener('submit',function(e){e.preventDefault();render();});
+ document.getElementById('resetBtn').addEventListener('click',function(){
+  var d={gross:'300000',basic:'150000',housing:'80000',transport:'40000',pensionOverride:'',nhf:'0',health:'0',rent:'1200000',otherDeductions:'0',exempt:'0'};
+  ids.forEach(function(id){document.getElementById(id).value=d[id];});render();
+ });
+ var toggle=document.getElementById('themeToggle');
+ function syncToggle(){toggle.setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='dark'?'true':'false');}
+ toggle.addEventListener('click',function(){
+  var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',next);
+  try{localStorage.setItem('theme',next);}catch(e){}
+  syncToggle();
+ });
+ syncToggle();
+ document.getElementById('stickyClose').addEventListener('click',function(){
+  document.getElementById('stickyAd').style.display='none';document.body.style.paddingBottom='0';
+ });
+ render();
+})();
+</script>
+</body>
+</html>

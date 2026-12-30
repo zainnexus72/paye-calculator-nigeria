@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="PAYE Calculator Nigeria — 2026 Tax Bands">
+  <rect width="1200" height="630" fill="#000"/>
+  <rect x="90" y="90" width="150" height="150" rx="34" fill="#fff"/>
+  <circle cx="141" cy="141" r="17" fill="none" stroke="#000" stroke-width="12"/>
+  <circle cx="189" cy="189" r="17" fill="none" stroke="#000" stroke-width="12"/>
+  <path d="M196 114 L134 216" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+  <text x="90" y="360" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="700" fill="#fff">PAYE Calculator</text>
+  <text x="90" y="452" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="700" fill="#fff">Nigeria</text>
+  <text x="90" y="535" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#ddd">2026 Tax Bands · Rent Relief · Band Breakdown</text>
+</svg>
